@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>網頁版俄羅斯方塊</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-shell" aria-label="俄羅斯方塊遊戲">
+        <div class="topbar">
+          <div>
+            <h1>俄羅斯方塊</h1>
+            <p id="status">按「開始」進入遊戲</p>
+          </div>
+          <div class="score-box">
+            <span>分數</span>
+            <strong id="score">0</strong>
+          </div>
+        </div>
+
+        <canvas id="board" width="300" height="600"></canvas>
+
+        <div class="controls">
+          <button id="startButton" type="button">開始</button>
+          <button id="pauseButton" type="button">暫停</button>
+        </div>
+
+        <div class="hint">
+          <span>← → 移動</span>
+          <span>↓ 加速</span>
+          <span>↑ 旋轉</span>
+          <span>空白鍵 直接落下</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
